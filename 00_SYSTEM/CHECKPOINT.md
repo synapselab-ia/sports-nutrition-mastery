@@ -2,7 +2,7 @@
 
 **Updated:** 2026-09-11
 **Canonical branch:** `main`
-**Project state:** `F0_STUDY_RUNBOOK_READY`
+**Project state:** `F0_PRODUCTION_COMPLETE__F1_PRODUCTION_NEXT`
 
 ## Canonical project state
 
@@ -180,6 +180,21 @@ Before administration of the cumulative Exit Assessment:
 
 If the exit answer key is exposed before independent administration, v1 is not treated as clean validation and an alternate form is required.
 
+## Production/validation scheduling decision — 2026-09-24
+
+By explicit learner direction, **curriculum production must not wait for learner validation of F0**.
+
+This does not weaken the mastery rules. It changes only scheduling:
+
+- F0 production is complete and remains available for later study/validation;
+- `F0-A24` learner validation is **DEFERRED**, not completed and not cancelled;
+- F0 learner state remains `UNSEEN` until observed study occurs;
+- F0.4 diagnostic remains `UNOBSERVED`;
+- no `STUDIED`, `RECALLED`, `APPLIED`, `INTEGRATED` or `MASTERED` state may be inferred from this scheduling change;
+- the existing `study/F0_STUDY_RUNBOOK.md`, module assessments and Exit Assessment remain canonical for when validation resumes;
+- production may now continue through F1, F2, F3, domain, application, controversy and integration blocks independently of pending learner testing, unless a demonstrated production-quality dependency requires otherwise.
+
+This restores the project rule in `PROJECT_SPEC.md`: production and learner validation are separate tracks.
 ## Current learner position
 
 **Learning position:** `UNSEEN`.
@@ -197,13 +212,14 @@ Creating the runbook changed **no learner state**.
 
 ## Operational constraints for the next phase
 
-- next work is learner validation, not additional F0 curriculum production;
-- initial F0.1 corpus must exclude its `EXERCISES.md` and `ANSWER_KEY.md`;
-- correction occurs only after an unaided response;
+- next work returns to **curriculum production**, beginning with F1;
+- learner validation remains available but is not a production blocker;
+- if F0 study resumes later, initial F0.1 corpus must still exclude its `EXERCISES.md` and `ANSWER_KEY.md`;
+- correction still occurs only after an unaided learner response;
 - only actual learner performance may be persisted;
 - personal/health information stays out of the public repository;
 - F0 Exit Assessment remains quarantined until runbook readiness criteria are met.
 
 ## NEXT_ACTION
 
-`F0-A24` — Begin the **first observed F0.1 learner study session** using `study/F0_STUDY_RUNBOOK.md`, `notebooklm/F0.1-scientific-questions/MANIFEST.md` and `STUDY_GUIDE.md`. Do not produce new curriculum. First verify/guide creation of the approved six-source F0.1 NotebookLM corpus without adding `EXERCISES.md`, `ANSWER_KEY.md`, QA metadata or future-module sources. Then begin the F0.1 study sequence with the conceptual skeleton and an unaided learner response before correction; use one-question-at-a-time Socratic retrieval rather than revealing answers. Persist only study/performance that actually occurs in the session: append `study/STUDY_HISTORY.md` when there is meaningful observed activity, add `ERROR_LEDGER.md` entries only for material demonstrated errors, and update `MASTERY_MATRIX.md` only if the observed evidence justifies a state transition. Do not administer the F0.4 diagnostic, later-module assessments or the F0 Exit Assessment in this action unless the canonical runbook is subsequently updated by a real learner event that makes such progression legitimate.
+`F1-A01` — Architect the complete production plan for **F1 — Bioquímica e biologia celular relevantes** without requiring any F0 learner validation first. Create the canonical F1 foundation directory and production architecture, including at minimum a `COURSE_MAP.md` and `PREREQUISITE_GRAPH.md`, with module IDs and dependency order covering: structure/function of proteins, carbohydrates and lipids; enzymes/basic kinetics; ATP and energy transfer; membranes/transport; cell signaling; gene regulation/protein synthesis; redox; and metabolic integration. Define learning objectives, P0/P1/P2 prerequisites, boundaries with F2/F3 and later nutrition domains, assessment architecture, NotebookLM packaging expectations, and production QA gates. Use current authoritative biochemical/cell-biology sources appropriate to each topic, but do not yet author the first full F1 lesson in the same action. Preserve all F0 learner states as pending/unchanged. After verification, update this checkpoint and leave exactly one subsequent production `NEXT_ACTION` for the first F1 instructional unit.
