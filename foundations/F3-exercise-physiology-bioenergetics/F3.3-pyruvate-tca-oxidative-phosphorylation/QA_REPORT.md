@@ -1,0 +1,6 @@
+# F3.3 | QA interno
+
+2026-12-10 | APPROVED para estudo inicial | Mesma IA, não revisão independente.
+- Conteúdo: PDC, 8 etapas, carbono, coenzimas, anaplerose, cadeia, P/O, lançadeiras, rendimento e O₂. S19/S20 reabertas; S104–S106 capítulos didáticos abertos; S104 contém uma frase inconsistente sobre ADP/piruvato e PDH, não reproduzida; S105 simplifica entrada de FADH₂ e NADH citosólico, confrontada com a distinção de entradas a Q e lançadeiras; S106 fornece a convenção numérica, limitada pela revisão S95; S96 tratado histórico recuperado; S95 revisão 2026 resumo efetivamente lido, texto editorial bloqueado; S97 estudo celular aberto, não generalizado ao exercício. S20 descreve distribuição de lançadeiras de forma simplificada; não adotada como regra. Hinkle e Chandel mitocôndria bloqueados; não contabilizados como fontes lidas. Convenção numérica declarada, não máximo estrutural.
+- Cálculos: 4+20+5+3=32, 4+20+3+3=30; +1 para fosforólise; cenários 29,8/28; 12 pares×0,5=6 O₂; 6 CO₂; 32/6=5,333; 3×32=96, 3×6=18. Pool 8+5×(0,8−1,1)=6,5. Sem contagem duplicada.
+- Pedagogia: objetivos, pré-requisitos, exemplos de sensibilidade, rubrica 100 pontos. Sem mensuração de ATP humano, revisão independente ou teste aplicado.
