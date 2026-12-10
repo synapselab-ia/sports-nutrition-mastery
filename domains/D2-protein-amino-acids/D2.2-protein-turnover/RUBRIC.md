@@ -1,0 +1,3 @@
+# D2.2 | Rubrica dinâmica
+Fundamentos 20: definir pools, S/B e N. Mecanismos 30: reciclagem/proteólise (10), metabolismo N (10), traçadores/fluxo (10). Aplicação 30: fechar balanços S/B/A (10), converter N/ureia e perdas (10), estimar Ra/Rd com entrada exógena (10). Integração 20: comparar métodos (10), limites e segurança (10). Erro crítico: S=saldo, ureia=N em massa, inferir tecido muscular de balanço corporal, aceitar degradação negativa sem revisar modelo. Caso inédito, unidades consistentes.
+Meta 80/100 sem erro crítico; aceitar abordagens equivalentes justificadas; definir parâmetros antes da tentativa, não revelar gabarito; reteste após reparo. Níveis: UNDERSTAND/MECHANISM/APPLY/EVIDENCE/INTEGRATE.

@@ -1,0 +1,28 @@
+# D2.1 | Digestão, absorção e disponibilidade de aminoácidos
+2026-12-10 | D2-A01 | P2: F1.2/F1.5/F1.8, F2.3. Objetivos: explicar hidrólise e transporte; diferenciar digestibilidade e aparecimento; calcular balanços com fronteira e tempo; avaliar evidência de cinética.
+
+## 1. Da estrutura ao lúmen
+Proteínas são polímeros de resíduos de aminoácidos unidos por ligações peptídicas. Nove aminoácidos são indispensáveis na dieta humana em condições usuais (histidina, isoleucina, leucina, lisina, metionina, fenilalanina, treonina, triptofano e valina); os demais podem ser produzidos em graus variáveis. Indispensável não significa que os outros sejam inúteis. Desnaturação altera conformação; hidrólise rompe ligações com participação de água. Não converter massa de proteína em massa livre de AA sem considerar água incorporada na hidrólise.
+A mastigação reduz partículas e altera acesso ao substrato. No estômago, HCl favorece desnaturação e ativação de pepsinogênio; pepsina cliva ligações internas. A acidez não substitui proteólise e o esvaziamento gástrico controla a entrega ao duodeno. Secretina favorece bicarbonato pancreático, que neutraliza ácido; CCK participa da resposta pancreática e motilidade. A matriz, processamento, volume e outros nutrientes podem modificar a cinética.
+## 2. Intestino e transporte
+Enteropeptidase da borda em escova ativa tripsinogênio; tripsina ativa outros zimogênios pancreáticos. Tripsina/quimotripsina/elastase clivam internamente; carboxipeptidases removem resíduos terminais. Peptidases luminais e de borda em escova geram AA e pequenos peptídeos. A secreção de precursores inativos reduz risco de proteólise inadequada no pâncreas; a ativação fisiológica ocorre no lúmen.
+A membrana apical de enterócitos dispõe de sistemas para AA neutros, catiônicos, aniônicos e outros, com mecanismos e seletividade diferentes. Alguns dependem de gradientes de Na⁺, mantidos indiretamente pela Na⁺/K⁺-ATPase basolateral. PepT1 usa o gradiente de H⁺ para transportar di/tripeptídeos; troca Na⁺/H⁺ contribui para restaurar esse gradiente. Peptidases intracelulares hidrolisam muitos desses peptídeos; saída basolateral por transportadores permite fluxo para sangue portal. Transporte secundário não usa ATP diretamente no PepT1, mas depende de gradientes sustentados pelo metabolismo. [S01,S02; F2.3/F1.8]
+## 3. Cinco fronteiras que não são sinônimas
+| Variável | Pergunta |
+|---|---|
+| Digestão | Que fração das ligações foi hidrolisada? |
+| Digestibilidade ileal aparente | Quanto do nutriente ingerido não é recuperado no íleo, incluindo contribuição endógena? |
+| Absorção | Quanto cruza epitélio? |
+| Aparecimento sistêmico exógeno | Quanto do AA alimentar aparece no sangue sistêmico no intervalo? |
+| Utilização | Quanto é incorporado a proteínas, transformado ou oxidado, e em qual tecido? |
+
+Secreções e células descamadas contêm proteína endógena. A correção de perdas endógenas deve respeitar método (basal/específica/total), sem assumir que toda saída ileal é alimento não digerido. A fermentação colônica modifica nitrogênio; digestibilidade fecal não equivale à ileal de cada AA. A qualidade proteica será estudada em D2.4.
+Intestino e fígado podem usar AA em síntese, metabolismo e produção de ureia antes de aparecimento periférico. Extração esplâncnica não é desperdício: tecidos viscerais têm funções e turnover. Uma concentração plasmática resulta de entrada e saída; pode permanecer baixa com elevado fluxo para tecidos. Um pico não é área sob curva de fluxo. [S03,S05]
+## 4. Caso quantitativo fictício
+Usar 40 g de equivalentes de resíduos marcados do alimento, não massa livre pós-hidrólise. Na janela completa idealizada, 4 g alimentares saem no íleo; 2 g endógenos não marcados também. Aparente=(40−6)/40=85%; após correção da perda endógena medida=(40−4)/40=90%. Se 9 g equivalentes dos 36 absorvidos são retidos/transformados na primeira passagem durante a janela, aparecem 27 g equivalentes (67,5% da entrada; 75% dos absorvidos). Se nas primeiras 2 h aparecem 12 g, isso não implica que os outros 15 g serão eliminados. Não concluir que 27 g vão ao músculo. Na vida real diferentes AA, reciclagem e transporte tornam essa contabilidade dependente do traçador e do método.
+Concentração: em um pool idealizado de 5 L, aumento de 20 µmol/L corresponde a 100 µmol de conteúdo adicional. Se entraram 800 µmol, houve 700 µmol de saída líquida sob volume fixo. Concentração não reconstrói entrada sem dados de saída.
+## 5. Cinética versus ranking
+Boirie et al. [S04, resumo] compararam proteínas lácteas e observaram perfis pós-prandiais diferentes; diferenças de oxidação e balanço de leucina em 7 h não demonstram que uma proteína é superior para hipertrofia por meses. Trommelen [S05] mostra que grandes refeições podem prolongar aparecimento e síntese. Portanto a frase “o corpo absorve só 30 g por refeição” confunde transporte com resposta de um tecido e uma janela. Não há base para impor tal teto universal. Também não se conclui que quanto maior a dose, melhor o resultado crônico.
+## 6. Transferência e segurança
+Matriz, preparo, trânsito, patologias GI, composição de AA e contexto energético influenciam interpretação. Distúrbios de absorção exigem avaliação clínica, não ajuste automático de suplemento. Em estudos, perguntar: qual AA, qual marcador, qual tecido, qual janela, qual comparador? A diferença de cinética é evidência de cinética, não de melhor desempenho.
+Síntese: hidrólise → produtos absorvíveis → transporte → primeira passagem → circulação → destinos; cada fronteira exige medida própria. D2.2 quantifica destinos e D2.3 diferencia renovação de acréscimo.

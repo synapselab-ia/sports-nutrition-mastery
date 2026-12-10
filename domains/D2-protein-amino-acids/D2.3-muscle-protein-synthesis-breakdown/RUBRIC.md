@@ -1,0 +1,3 @@
+# D2.3 | Rubrica dinâmica
+Fundamentos 20: definir MPS/MPB, frações e FSR. Mecanismos 30: sinalização e EAA (15), remodelamento e escalas (15). Aplicação 30: FSR com precursor (12), fluxo absoluto/saldo (12), sensibilidade a pressupostos (6). Integração 20: reconciliar S05/S06 sem universalizar (10), diferenciar associação aguda e resultado crônico (10). Erro crítico: FSR=hipertrofia, 100 g como dose universal, fosforilação=fluxo, FFM=músculo. Caso inédito com comparação de janelas.
+Meta 80/100 sem erro crítico; aceitar abordagens equivalentes justificadas; definir parâmetros antes da tentativa, não revelar gabarito; reteste após reparo. Níveis: UNDERSTAND/MECHANISM/APPLY/EVIDENCE/INTEGRATE.

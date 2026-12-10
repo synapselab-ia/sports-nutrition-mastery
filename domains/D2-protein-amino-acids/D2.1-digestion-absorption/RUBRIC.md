@@ -1,0 +1,3 @@
+# D2.1 | Rubrica dinâmica
+Fundamentos 20: definir hidrólise, absorção e aparecimento, cada distinção essencial. Mecanismos 30: sequência estômago/pâncreas/borda em escova (12), gradientes e PepT1 (10), primeira passagem (8). Aplicação 30: fechar balanço em equivalentes (15), perdas endógenas e denominador (10), concentração vs fluxo (5). Integração 20: comparar cinética e hipertrofia (10), limites do estudo e segurança (10). Erro crítico: teto universal de absorção inferido de MPS; equiparar todo AA sistêmico a músculo. Caso inédito com nova janela e perdas.
+Meta 80/100 sem erro crítico; aceitar abordagens equivalentes justificadas; definir parâmetros antes da tentativa, não revelar gabarito; reteste após reparo. Níveis: UNDERSTAND/MECHANISM/APPLY/EVIDENCE/INTEGRATE.
