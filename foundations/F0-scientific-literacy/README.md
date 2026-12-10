@@ -1,3 +1,5 @@
+> **v2.0:** F0 é material complementar, não pré-requisito global de F1. O ChatGPT pode gerar questões inéditas com base nestas aulas. Referências operacionais a NotebookLM são históricas.
+
 # F0 — Scientific Literacy and Quantitative Reasoning
 
 Primeiro bloco obrigatório do currículo.

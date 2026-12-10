@@ -13,7 +13,7 @@ O sistema deve funcionar simultaneamente como:
 - mapa de claims e grau de certeza;
 - ambiente de avaliação e domínio;
 - memória persistente entre chats;
-- gerador de pacotes de estudo para NotebookLM.
+- sistema de tutoria, geração dinâmica de questionários e avaliação no ChatGPT.
 
 ## 2. Meta de aprendizagem
 
@@ -83,20 +83,11 @@ O conhecimento é organizado por dependência conceitual, não por semestre.
 
 A produção curricular e a validação de aprendizagem são trilhas separadas.
 
-Uma aula pode ser produzida sem que a anterior esteja testada. Porém, `MASTERED` exige evidência real de desempenho.
+Uma aula pode ser produzida sem que a anterior esteja testada. Ações relacionadas podem ser executadas em lote; não é necessário preproduzir bancos de exercícios para todas as aulas. Porém, `MASTERED` exige evidência real de desempenho.
 
-## 8. NotebookLM
+## 8. ChatGPT como ambiente de aprendizagem
 
-NotebookLM é uma camada de estudo, não a fonte canônica.
-
-O repositório define:
-
-- quais fontes entram;
-- qual objetivo de aprendizagem;
-- quais perguntas devem ser exploradas;
-- quais limitações devem ser observadas.
-
-Cada pacote deve ter manifesto rastreável no repositório.
+GitHub mantém aulas, fontes, objetivos, rubricas, registros e prompts. ChatGPT consulta seletivamente os materiais canônicos, ensina, gera questões inéditas, corrige e conduz revisões. Não há dependência de NotebookLM. Avaliações formais usam objetivos, rubricas e critérios definidos antes da aplicação; não divulgar soluções antes da tentativa. F0 é complementar, acionado quando lacunas metodológicas forem demonstradas ou por interesse do estudante. Nenhum domínio prévio é automaticamente validado.
 
 ## 9. Repositório público
 

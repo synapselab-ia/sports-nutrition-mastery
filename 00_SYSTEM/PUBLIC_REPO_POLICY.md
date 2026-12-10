@@ -29,6 +29,6 @@ O repositório é público por decisão do projeto. Portanto, ele só deve conte
 
 Se o usuário quiser aplicar conhecimento à própria dieta, exames ou saúde, essa análise pode ocorrer na conversa, mas não deve ser gravada no repositório público salvo se for completamente anonimizada e o usuário pedir explicitamente.
 
-## Fontes para NotebookLM
+## Fontes e avaliações
 
-O manifesto pode registrar DOI, URL, título e instruções. PDFs de terceiros só entram no GitHub quando houver permissão clara de redistribuição. Caso contrário, o usuário adiciona a fonte diretamente ao NotebookLM ou usa link permitido.
+Registrar DOI, URL, título, licença quando relevante e instruções de consulta. Não publicar texto integral protegido sem permissão. Não publicar respostas individuais, dados pessoais ou gabaritos de avaliação ativa; manter somente resumo acadêmico não identificável e evidência agregada quando apropriado. Em repositório público, gabaritos históricos não garantem sigilo; usar questões inéditas para avaliação formal.

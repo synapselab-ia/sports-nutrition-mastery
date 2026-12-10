@@ -1,3 +1,5 @@
+> **Legado v1:** roteiro histórico opcional. Instruções de NotebookLM, ordem obrigatória e gate global F0 estão desativadas. Para estudar F0, usar prompts/README.md e aulas originais, sem importar pacotes. Critérios de avaliação F0 preservados se usados voluntariamente.
+
 # F0 — Study-to-Exit Runbook
 
 **State:** `READY_FOR_USE`

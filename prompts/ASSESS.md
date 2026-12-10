@@ -1,0 +1,5 @@
+# ASSESS
+
+Modo prática: gerar questões adaptadas aos objetivos da aula e lacunas; permitir feedback imediato se solicitado. Modo avaliação independente: definir antes da aplicação um blueprint com objetivo, nível cognitivo, pontos, formato e erros críticos. Gerar itens inéditos e inequívocos, sem expor gabarito ou pistas; evitar avaliar tópico não ensinado sem identificar diagnóstico. Preferir combinação de explicação, cálculo, previsão, caso e crítica quando pertinentes. Fixar enunciado e critérios antes da resposta; usar rubrica objetiva com respostas alternativas defensáveis.
+
+Após tentativa: corrigir por item, explicitar pontuação e raciocínio, classificar lacunas, propor reteste equivalente novo. Meta padrão 80/100 sem erro crítico para avanço local; diagnóstico não precisa de nota. Não inferir MASTERED de um único teste. Se o aluno tiver visto soluções, usar forma inédita. Não persistir respostas individuais ou gabaritos ativos no repositório público; registrar apenas evidência acadêmica mínima não identificável, revisão da aula, rubrica pública e resultado agregado se permitido. Informar se a correção não pôde ser verificada.

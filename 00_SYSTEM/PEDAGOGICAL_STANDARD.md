@@ -48,7 +48,7 @@ Para conceitos abstratos, preferir:
 
 ## Recuperação ativa
 
-Inserir questões ao longo do módulo e ao final. Perguntas devem aumentar em dificuldade e não substituir a explicação.
+O tutor gera questões de recuperação ativa sob demanda ao longo e ao final do módulo, a partir de objetivos e fontes verificáveis. Perguntas devem aumentar em dificuldade e não substituir a explicação. Exemplos resolvidos podem integrar a aula; bancos de questões e gabaritos antecipados não são obrigatórios.
 
 ## Autossuficiência
 

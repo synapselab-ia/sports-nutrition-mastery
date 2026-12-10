@@ -1,3 +1,5 @@
+> **DESATIVADO em v2.0.** Documento histórico preservado; não executar este protocolo. Usar ../prompts/README.md.
+
 # NOTEBOOKLM PROTOCOL
 
 ## Papel

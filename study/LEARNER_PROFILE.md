@@ -7,10 +7,10 @@ Perfil acadêmico não sensível usado para adaptar profundidade e avaliação.
 ## Estado inicial
 
 - objetivo: domínio avançado de ciência da nutrição esportiva;
-- abordagem: formação do zero até leitura crítica e integração avançada;
+- abordagem: progressão adaptativa com aproveitamento de conhecimento prévio;
 - prioridade: compreensão real acima de memorização superficial;
-- ferramentas: GitHub + IA + NotebookLM;
-- domínio inicial presumido: `UNKNOWN` — deve ser medido, não inferido;
+- ferramentas: GitHub + ChatGPT;
+- domínio inicial: `UNKNOWN` — diagnóstico oportuno; F0 complementar, sem bloqueio;
 - preferência operacional: continuidade entre chats pelo protocolo canônico.
 
 ## Regra

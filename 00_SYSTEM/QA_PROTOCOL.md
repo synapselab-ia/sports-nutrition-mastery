@@ -2,7 +2,7 @@
 
 ## Estados de produção
 
-`DRAFT → CONTENT_QA → EVIDENCE_QA → PEDAGOGICAL_QA → MASTERY_QA → APPROVED → STUDY_PACKAGE_READY`
+`DRAFT → CONTENT_QA → EVIDENCE_QA → PEDAGOGICAL_QA → MASTERY_QA → APPROVED`
 
 ## CONTENT_QA
 
@@ -46,15 +46,9 @@ Verificar:
 
 Verificar se o módulo permite testar o nível de competência prometido. Uma aula sobre crítica de evidência não pode terminar apenas em questões de definição.
 
-## STUDY PACKAGE QA
+## QA de avaliação dinâmica
 
-Quando houver pacote NotebookLM:
-
-- fontes do manifesto existem e são as pretendidas;
-- prioridade/função de cada fonte está explicada;
-- perguntas cobrem conceito, mecanismo, crítica e integração;
-- nenhuma fonte protegida foi publicada indevidamente no GitHub;
-- versão do manifesto corresponde ao módulo atual.
+Antes de aplicar avaliação, vincular questões aos objetivos e à versão da aula; definir pontuação, critérios, alternativas defensáveis, erros críticos e nível cognitivo. Não revelar respostas durante tentativa independente. Depois da resposta, corrigir com base na rubrica, registrar limitações e oferecer reteste equivalente. Não exigir pacote de estudo externo nem banco antecipado. Aprovação interna pela IA não equivale a revisão externa.
 
 ## Gate decisivo
 

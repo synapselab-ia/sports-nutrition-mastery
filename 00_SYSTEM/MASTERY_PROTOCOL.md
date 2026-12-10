@@ -56,3 +56,7 @@ Domínio pode regredir. Tópicos importantes devem reaparecer em revisões cumul
 ## 7. Produção não bloqueada
 
 A produção de novos módulos pode continuar enquanto validações estão pendentes, salvo quando uma lacuna de pré-requisito demonstrada torna pedagogicamente inadequado avançar.
+
+## 8. Progressão adaptativa v2.0
+
+F0 é complementar e pode ser consultado por lacuna. Autodeclaração de conhecimento não altera estado de domínio. Avaliação diagnóstica breve ou demonstração durante estudo pode evitar repetição. Para novos módulos, usar rubrica definida antes da tentativa e meta padrão de 80/100, sem erro crítico; ajustar justificadamente ao objetivo. INTEGRATED e MASTERED exigem evidência de integração e desempenho repetido, respectivamente. Revisões sugeridas em 1–3, 7 e 14–21 dias, ajustadas por desempenho; não implicam agendamento automático. Avaliações antigas F0 conservam seus critérios históricos se utilizadas, mas não bloqueiam a rota principal.

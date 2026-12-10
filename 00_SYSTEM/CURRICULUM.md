@@ -1,8 +1,8 @@
 # CURRICULUM — Sports Nutrition Mastery
 
-O currículo é organizado por dependência conceitual. A numeração indica sequência padrão, não rigidez absoluta.
+O currículo é organizado por dependência conceitual. F1 é a entrada padrão de produção e estudo; F0 é complementar e transversal, não um gate global. A rota de estudo é adaptativa: antecipar aplicações e ensinar pré-requisitos estruturais quando necessários. F2 e F3 cobrem fisiologia e bioenergética; D1–D8 aprofundam nutrição; A1–A9 aplicam conhecimento a casos; C1 e X1 integram e revisam criticamente. IDs históricos são preservados.
 
-## F0 — Alfabetização científica e quantitativa
+## F0 — Alfabetização científica e quantitativa (complementar)
 
 - F0.1 pergunta científica e hipótese;
 - F0.2 desenhos de estudo;

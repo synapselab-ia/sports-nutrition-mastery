@@ -1,45 +1,13 @@
-# START HERE — canonical resume protocol
+# START HERE | v2.0
 
-Toda nova IA deve começar aqui.
+1. Leia este arquivo e CHECKPOINT.md.
+2. Consulte PROJECT_SPEC.md para escopo e CURRICULUM.md para mapa, se necessário.
+3. Identifique o objetivo explícito do usuário: produzir, estudar, tirar dúvida, praticar, avaliar, revisar ou auditar. Se ausente, use NEXT_ACTION de produção como padrão para desenvolvimento.
+4. Leia o modo pertinente em ../prompts/README.md e os artefatos do tópico, incluindo fontes registradas e dependências efetivas.
+5. Trabalhe em um lote coerente, sem exigir uma conversa por ação. Não reabra itens concluídos sem motivo. Faça verificação científica e pedagógica proporcional ao risco e à complexidade.
+6. Se não houver acesso à fonte, explicite a limitação; não invente referência, resultado, domínio ou atualização de GitHub.
+7. Ao final de trabalho substantivo, registre alterações e estado real; atualize CHECKPOINT somente se o estado de produção ou aprendizagem realmente mudou. Não grave dados pessoais/sensíveis. Não publique respostas do aluno ou gabaritos de avaliações em andamento.
 
-## Startup mínimo
+F0 é complementar, consultável sob demanda. Sem aprovação obrigatória do F0 antes de F1. Artefatos legados permanecem para consulta, mas não governam a operação v2.0.
 
-Leia, nesta ordem:
-
-1. `00_SYSTEM/START_HERE.md`;
-2. `00_SYSTEM/CHECKPOINT.md`;
-3. `00_SYSTEM/PROJECT_SPEC.md`.
-
-Depois abra apenas os protocolos e artefatos exigidos pela `NEXT_ACTION` atual.
-
-## Autoridade
-
-- GitHub é canônico; chat é descartável.
-- Execute exatamente uma `NEXT_ACTION` por sessão, salvo instrução explícita do usuário.
-- Não refaça trabalho concluído sem evidência de inconsistência.
-- Não marque aprendizagem como domínio sem desempenho observado.
-- Não transforme incerteza científica em certeza didática.
-- Toda afirmação material de ciência aplicada deve ser rastreável a fonte adequada.
-
-## Gate antes de produzir conteúdo
-
-Para qualquer módulo de conteúdo:
-
-1. identificar pré-requisitos;
-2. definir perguntas de aprendizagem;
-3. levantar fontes adequadas;
-4. distinguir consenso, evidência emergente e controvérsia;
-5. produzir material autossuficiente;
-6. aplicar QA científico e pedagógico;
-7. preparar o pacote de estudo/NotebookLM quando pertinente;
-8. atualizar estado e deixar exatamente uma nova `NEXT_ACTION`.
-
-## Fechamento
-
-Ao terminar uma ação substantiva:
-
-- verifique os arquivos alterados;
-- atualize `00_SYSTEM/CHECKPOINT.md`;
-- preserve pendências reais;
-- registre apenas estado verificável;
-- deixe exatamente uma `NEXT_ACTION` executável.
+GitHub canônico; ChatGPT único ambiente necessário de estudo. A produção não depende de validação do estudante. Inicie estudo assim que houver aula aprovada, se solicitado.
