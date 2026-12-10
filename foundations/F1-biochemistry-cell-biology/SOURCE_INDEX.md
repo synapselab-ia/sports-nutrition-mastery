@@ -45,3 +45,31 @@ Foram abertos os trechos relevantes de S04, S05, S06, S07 e S16–S24. Livros-te
 - S06: descrição ampla de liberação de glicose pelo glicogênio não deve ser estendida ao músculo; S22 esclarece diferença tecidual.
 - S19: afirmação simplificada de que polissacarídeos não digeríveis não têm valor nutricional não é adotada; S23 sustenta fermentação variável. 
 - As afirmações de mecanismo são fundamentos educacionais, não claims de eficácia de dieta/suplemento. Aplicações futuras exigem revisão contemporânea específica. Nenhum texto integral protegido redistribuído.
+
+
+## Lote F1.5–F1.7 | Consulta efetiva em 2026-12-10
+
+Reabertos S08 (OpenStax Enzymes), S09 (Alberts Catalysis, via /sites/books/NBK26838/ após bloqueio no outro endereço), S10 (ATP) e S11 (Energy in Living Systems). Abertos os capítulos/artigos S25–S35 abaixo; consultados trechos pertinentes, não necessariamente o texto inteiro. Fundamentos estáveis, sem revisão sistemática própria nem diretrizes de dose. As equações e exemplos fictícios são sínteses didáticas autorais.
+
+| ID | Fonte (URL) | Tipo, contexto e uso | Limitações |
+|---|---|---|---|
+| F1-S25 | Biology LibreTexts / Roosevelt University. [2.2.7 Kinetics with Enzymes](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/02%3A_Unit_2_-_Enzymes/2.02%3A_Enzyme_Kinetics/2.2.07%3A_Kinetics_with_Enzymes) | Material didático; estado estacionário, Km, kcat, saturação | Modelos ideais, não fluxo humano |
+| F1-S26 | Assay Guidance Manual. [Mechanism of Action Assays for Enzymes](https://www.ncbi.nlm.nih.gov/sites/books/NBK92001/?report=reader) | Manual técnico; ensaios e inibição reversível | Condições de ensaio; não extrapolar eficácia farmacológica ou nutricional |
+| F1-S27 | Cooper GM. The Cell: A Molecular Approach, 2nd ed., 2000. [Metabolic Energy](https://www.ncbi.nlm.nih.gov/sites/books/NBK9903/) | Tratado; energia livre, acoplamento e ATP | Edição histórica, fundamento estável; não adotar valores celulares como universais |
+| F1-S28 | TU Delft Interactive Textbooks. Biochemistry. [5. Bioenergetics](https://interactivetextbooks.tudelft.nl/biochemistry/content/Chapter_5_Bioenergetics.html) | Livro didático; equilíbrio, ΔG e dependência de concentrações | A aula explicita atividades adimensionais e aproximação ideal, em vez de constantes com unidades ou concentração universal |
+| F1-S29 | Alberts B et al. Molecular Biology of the Cell, 4th ed., 2002. [Electron-Transport Chains and Their Proton Pumps](https://www.ncbi.nlm.nih.gov/sites/books/NBK26904/) | Tratado; potenciais, carreador, gradiente, cadeia | Edição histórica; não inferir rendimento ATP fixo |
+| F1-S30 | [NAD(H) and NADP(H) in plants and mammals](https://pmc.ncbi.nlm.nih.gov/articles/PMC12178909/), 2025 | Revisão; funções distintas e compartimentalização | Inclui plantas; usar apenas princípios gerais e dados mamíferos |
+| F1-S31 | [Riboflavin: a scoping review for Nordic Nutrition Recommendations 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10770701/), 2023/2024 | Revisão de escopo; flavinas, estados redox, ligação a proteínas | Usada para fundamento, não recomendações de dose |
+| F1-S32 | [Spatiotemporal compartmentalization of hepatic NADH and NADPH metabolism](https://pmc.ncbi.nlm.nih.gov/articles/PMC5961030/), 2018 | Minirrevisão; compartimentalização e funções redox/não redox | Foco hepático; não extrapolar razões quantitativas para músculo |
+| F1-S33 | [Exercise Metabolism: Fuels for the Fire](https://pmc.ncbi.nlm.nih.gov/articles/PMC6071548/), 2018 | Revisão narrativa; vias integradas no músculo e lactato | Rendimentos históricos da tabela não adotados; não usar valores universais |
+| F1-S34 | Gastin PB, Suppiah HT. Anaerobic and Aerobic Energy System Contribution During Maximal Exercise: A Systematic Review. Sports Med. 56:1723–1747, 2026. [DOI 10.1007/s40279-026-02414-7](https://doi.org/10.1007/s40279-026-02414-7) | Revisão sistemática, 102 estudos de esforço máximo único em adultos; interação dos sistemas | Busca até jan/2020; predominância masculina, métodos indiretos e heterogeneidade; exclui esforço submáximo/repetido |
+| F1-S35 | OpenStax Biology 2e. [7.4 Oxidative Phosphorylation](https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation) | Livro didático; cadeia e ATP sintase | Esquema introdutório; distinguir gradiente eletroquímico e não só concentração |
+
+### Decisões de QA do lote
+- Km não é necessariamente Kd; inibição competitiva não exige sítio físico idêntico (S25/S26).
+- S10: linguagem de "ligações de alta energia" e dissociação espontânea rápida não foi adotada literalmente. A reação completa e a barreira cinética são distintas (S09/S27).
+- S28: atividades relativas ao estado padrão e Q′ adimensional explicitados; estado transformado não é estado celular.
+- S33: valores fixos históricos de ATP por substrato não usados; F3 deverá definir hipóteses de rendimento.
+- S34: publicação recente não significa busca recente; data de corte 2020 e escopo de esforço máximo único preservados.
+- Abertura direta de https://www.nature.com/articles/s42255-020-0251-4 e de https://pmc.ncbi.nlm.nih.gov/articles/PMC5737637/ falhou. Não contabilizadas como fontes lidas. A rota alternativa de S09 foi acessível.
+- Revisão interna da mesma IA; nenhum dado de intervenção individual, dose ou prescrição. Fontes mais atuais e pertinentes serão exigidas para aplicações futuras.
