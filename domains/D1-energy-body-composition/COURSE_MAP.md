@@ -12,8 +12,8 @@ Versão 1.0, 2026-12-10. Objetivo: reconstruir balanços energéticos, estimar e
 | D1.7 | Composição corporal e modelos de compartimentos | Massa gorda, FFM, LBM, músculo, água, glicogênio, 2C/3C/4C e densidade | Interpretar mudanças e balanços sem equiparar FFM a músculo | APPROVED interno |
 | D1.8 | Métodos e limitações de composição corporal | DXA, BIA, dobras, pletismografia, diluição, imagem; padronização, confiabilidade e mudança detectável | Selecionar método e interpretar erro, hidratação e comparabilidade | APPROVED interno |
 | D1.9 | Disponibilidade energética, LEA e REDs | EA, definição de EEE e FFM, propagação de erro, adaptação, saúde/performance, segurança e consenso | Distinguir EA de balanço, reconhecer risco sem diagnóstico por limiar | APPROVED interno |
-| D1.10 | Déficit, manutenção e superávit | Trajetórias, partição, evidência de intervenções, adequação, contextualização treino/população e segurança | Criticar estudos e estratégias sem inferir dose individual | PENDING |
-| D1.11 | Monitoramento e integração | Séries temporais, ruído, estimativa e revisão de hipóteses, caso multidomínio | Defender interpretação quantitativa, dados faltantes, alternativas e limites | PENDING |
+| D1.10 | Déficit, manutenção e superávit | Trajetórias, partição, evidência de intervenções, adequação, contextualização treino/população e segurança | Criticar estudos e estratégias sem inferir dose individual | APPROVED interno |
+| D1.11 | Monitoramento e integração | Séries temporais, ruído, estimativa e revisão de hipóteses, caso multidomínio | Defender interpretação quantitativa, dados faltantes, alternativas e limites | APPROVED interno |
 
 ## Fronteiras
 D1.1–D1.3 definem balanços e componentes; D1.4–D1.6 aprofundam medida e compensação; D1.7–D1.9 estabelecem composição e segurança; D1.10–D1.11 integram evidência de estratégias. D2/D3/D4 aprofundam nutrientes; A1/A5/A6 e A7/A9 tratam aplicações e populações específicas. Não prescrever redução ou aumento de peso, alvos calóricos ou manipulação de água. Casos fictícios e educacionais. Segurança (LEA/REDs, transtornos alimentares, condições clínicas) é contextual desde a primeira aula, com aprofundamento D1.9 antes de estratégias.
@@ -22,5 +22,8 @@ D1.1–D1.3 definem balanços e componentes; D1.4–D1.6 aprofundam medida e com
 - D1-A01: arquitetura e D1.1–D1.3 (entregue).
 - D1-A02: D1.4–D1.6 (metabolismo de repouso, métodos de gasto e adaptação; entregue).
 - D1-A03: D1.7–D1.9 (composição, métodos e EA/REDs; entregue).
-- D1-A04: D1.10–D1.11 e auditoria de fechamento.
+- D1-A04: D1.10–D1.11 e auditoria de fechamento (entregue).
 Lotes são revisáveis conforme pesquisa/QA, não dependem de progresso do aluno. Nenhuma unidade pendente está aprovada por constar no mapa.
+
+## Encerramento
+D1.1–D1.11 APPROVED em QA interno para estudo inicial, com ressalvas de acesso e revisão. Ver D1_CLOSURE_AUDIT.md. Nenhum estado de aprendizagem inferido.
