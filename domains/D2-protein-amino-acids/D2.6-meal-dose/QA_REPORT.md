@@ -1,0 +1,4 @@
+# D2.6 | QA interno
+2026-12-10 | D2-A02 | APPROVED para estudo inicial. PASS com ressalvas não impeditivas; auditoria pela mesma IA, sem revisão externa.
+CONTENT: 30/60=0,5, 30/90=0,333; 30×90 mg=2,7 g; B 45 g iguala leucina nominal; 0,010/0,049=20,4%; áreas 0,15 e 0,24; soma diária coerente. EVIDENCE: S06 trechos, S23 resumo aberto, S05/S08 reabertura limitada (texto histórico), S18 texto; S24 sem resultados recuperados. Evidência discordante por fonte/janela/contexto; não atribuir causalidade a modificador não isolado. PEDAGOGICAL: exemplos, tabela, curva e contraexemplos; MASTERY: rubrica exige cálculo e desenho comparativo. Ressalva: reabrir S05/S06/S24 para análise de dados primários detalhados; não afirma equivalência ou teto.
+Gate: objetivos delimitados cobertos e avaliáveis; nenhuma avaliação de estudante. Fontes no índice local.

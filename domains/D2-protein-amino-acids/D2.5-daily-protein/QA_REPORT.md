@@ -1,0 +1,4 @@
+# D2.5 | QA interno
+2026-12-10 | D2-A02 | APPROVED para estudo inicial. PASS com ressalvas não impeditivas; auditoria pela mesma IA, sem revisão externa.
+CONTENT: 115/75=1,533; 100/75=1,333; 120/60=2; 120×4/2400=20%; 120/9=13,33; contrastes 0,4 e 0,1; modelo fictício 0,48/0,64. EVIDENCE: S09 trechos e resumo histórico, correção S20 efetivamente lida (conflito de interesse); S19/S21/S25 texto, S22 resumo indexado, S08 trechos/histórico, S18 texto. IC do breakpoint não é dose individual; SMD e kg separados. PEDAGOGICAL: referência, denominador, substituição, regressão e contraste. MASTERY: rubrica testa inferência e segurança. Ressalva: original S09 bloqueado nesta rodada, não declarar reanálise integral.
+Gate: objetivos delimitados cobertos e avaliáveis; nenhuma avaliação de estudante. Fontes no índice local.

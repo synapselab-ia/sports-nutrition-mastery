@@ -1,0 +1,4 @@
+# D2.4 | QA interno
+2026-12-10 | D2-A02 | APPROVED para estudo inicial. PASS com ressalvas não impeditivas; auditoria pela mesma IA, sem revisão externa.
+CONTENT: padrões FAO conferidos nas pp.22–23 e 27; distinguir padrão de regulação. A 28,8/48=0,60; B 14,4/23=0,6261; mistura 1926/40=48,15, 918/40=22,95, mínimo 99,78%; mistura 60% A=44,28/48=92,25%. PDCAAS com padrão comum didático explicitado. EVIDENCE: FAO texto/páginas visualizadas; S14/S16 trechos indexados, S15 resumo aberto, S17/S18/S25 textos. Não usar coeficientes reais não recuperados; fonte habitual não randomizada em S15. PEDAGOGICAL: definições, fórmulas, mistura e contraexemplos; P2 existentes. MASTERY: rubrica testa cálculo e crítica. Ressalva: texto integral S14/S16 bloqueado, sem números atribuídos.
+Gate: objetivos delimitados cobertos e avaliáveis; nenhuma avaliação de estudante. Fontes no índice local.

@@ -1,0 +1,3 @@
+# D2.4 | Rubrica dinâmica
+Fundamentos 20: EAA e grupos SAA/AAA (8), padrão/limitante (12). Mecanismos 30: matriz e processamento (10), digestibilidade ileal/fecal e métodos (12), disponibilidade vs MPS (8). Aplicação 30: AAS/PDCAAS (8), DIAAS (10), mistura por mg e g proteína (12). Integração 20: avaliar fontes animais/vegetais (12), limites/segurança (8). Erros críticos: média de DIAAS de ingredientes, interpretar DIAAS como % absorção, usar padrão de idade errado sem declarar, afirmar equivalência universal por p>0,05.
+Meta 80/100 sem erro crítico; questões inéditas com parâmetros definidos antes da tentativa; aceitar alternativas justificadas; reteste equivalente após reparo. Níveis UNDERSTAND/MECHANISM/APPLY/EVIDENCE/INTEGRATE. Não publicar gabarito ativo.
