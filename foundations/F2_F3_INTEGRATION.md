@@ -1,6 +1,6 @@
 # F2/F3 | Arquitetura integrada
 
-2026-12-10. F1 encerrado internamente; F2 (10 unidades) e F3 (12 unidades) estruturados, total 22. Apenas F2.1 foi produzida neste lote. A numeração e a granularidade são decisões pedagógicas desta arquitetura; nenhum ID F1 foi alterado.
+2026-12-10. F1 encerrado internamente; F2 (10 unidades) e F3 (12 unidades) estruturados, total 22. F2.1–F2.4 produzidas e aprovadas internamente até F2-F3-A02. A numeração e a granularidade são decisões pedagógicas desta arquitetura; nenhum ID F1 foi alterado.
 
 - [F2 mapa](F2-human-physiology/COURSE_MAP.md), [grafo](F2-human-physiology/PREREQUISITE_GRAPH.md), [avaliação](F2-human-physiology/ASSESSMENT_BLUEPRINT.md).
 - [F3 mapa](F3-exercise-physiology-bioenergetics/COURSE_MAP.md), [grafo](F3-exercise-physiology-bioenergetics/PREREQUISITE_GRAPH.md), [avaliação](F3-exercise-physiology-bioenergetics/ASSESSMENT_BLUEPRINT.md).
@@ -8,7 +8,7 @@
 
 ## Sequência de entrega
 1. F2.1 homeostase (entregue).
-2. F2.2–F2.4 endócrino, gastrointestinal/fígado e músculo.
+2. F2.2–F2.4 endócrino, gastrointestinal/fígado e músculo (entregues).
 3. F2.5–F2.7 cardiovascular, respiração e renal/ácido-base.
 4. F2.8–F2.10 adiposo, neural/apetite e termorregulação; auditoria F2.
 5. F3.1–F3.4 ATP e vias metabólicas.
