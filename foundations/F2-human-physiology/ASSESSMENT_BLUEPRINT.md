@@ -18,3 +18,6 @@ Avaliações locais: 100 pontos (20 fundamentos, 30 mecanismos, 30 aplicação q
 Avaliação cumulativa opcional: gerar cenário integrativo novo após estudo; 100 pontos, meta proposta 85, mínimo 70% por bloco e nenhum erro crítico. Distribuir por grupos de competências, e não por mera memorização; pesos e rubricas definidos previamente. Reteste equivalente após reparo; domínio robusto exige recuperação atrasada e repetida. Sem banco fixo, sem publicação de respostas pessoais. Não bloquear produção.
 
 Cumulativa F2: homeostase/endócrino 25; gastrointestinal/adiposo 20; músculo/neural 20; cardiorrespiratório 20; renal/térmico 15. Casos devem preservar condições e escalas de tempo.
+
+## Encerramento da produção
+As dez rubricas locais estão disponíveis. Na cumulativa opcional, usar caso inédito que combine pelo menos dois sistemas em cada bloco de competências, com dados suficientes e condições explícitas. Definir critérios antes da tentativa, evitar diagnosticar casos clínicos e não expor respostas antecipadas. A aprovação cumulativa não equivale a MASTERED; não bloqueia F3. Ver F2_CLOSURE_AUDIT.md.

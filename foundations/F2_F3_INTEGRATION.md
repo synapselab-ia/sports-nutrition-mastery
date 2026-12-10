@@ -1,6 +1,6 @@
 # F2/F3 | Arquitetura integrada
 
-2026-12-10. F1 encerrado internamente; F2 (10 unidades) e F3 (12 unidades) estruturados, total 22. F2.1–F2.7 produzidas e aprovadas internamente até F2-F3-A03. A numeração e a granularidade são decisões pedagógicas desta arquitetura; nenhum ID F1 foi alterado.
+2026-12-10. F1 encerrado internamente; F2 (10 unidades) e F3 (12 unidades) estruturados, total 22. F2.1–F2.10 produzidas e aprovadas internamente até F2-F3-A04; F2 encerrado com ressalvas (F2-human-physiology/F2_CLOSURE_AUDIT.md). A numeração e a granularidade são decisões pedagógicas desta arquitetura; nenhum ID F1 foi alterado.
 
 - [F2 mapa](F2-human-physiology/COURSE_MAP.md), [grafo](F2-human-physiology/PREREQUISITE_GRAPH.md), [avaliação](F2-human-physiology/ASSESSMENT_BLUEPRINT.md).
 - [F3 mapa](F3-exercise-physiology-bioenergetics/COURSE_MAP.md), [grafo](F3-exercise-physiology-bioenergetics/PREREQUISITE_GRAPH.md), [avaliação](F3-exercise-physiology-bioenergetics/ASSESSMENT_BLUEPRINT.md).
@@ -10,7 +10,7 @@
 1. F2.1 homeostase (entregue).
 2. F2.2–F2.4 endócrino, gastrointestinal/fígado e músculo (entregues).
 3. F2.5–F2.7 cardiovascular, respiração e renal/ácido-base (entregues).
-4. F2.8–F2.10 adiposo, neural/apetite e termorregulação; auditoria F2.
+4. F2.8–F2.10 adiposo, neural/apetite e termorregulação; auditoria F2 (entregues).
 5. F3.1–F3.4 ATP e vias metabólicas.
 6. F3.5–F3.8 substratos, VO₂, limiares e modalidades.
 7. F3.9–F3.12 fadiga, adaptação, recuperação e integração; auditoria F3.

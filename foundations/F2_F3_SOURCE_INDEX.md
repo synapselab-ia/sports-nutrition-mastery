@@ -110,3 +110,42 @@ Perguntas: como pressão e fluxo se relacionam à entrega de substratos; como ve
 - S55: modelo clássico de reabsorção venosa contínua não generalizado, confrontado com S56/S57. S61: coeficientes de capacidade de ligação de Hb explicitados. S62: não confundir Bohr e Enghoff.
 - S05: osmolalidade por massa de solvente; S12: exalar CO₂ tende a elevar pH em demais condições fixas, não reduzir. S64/S66: transporte de ureia e ECA/efeito sobre TFG tratados sem simplificações universais. S72: bicarbonato novo não equivale à recuperação de bicarbonato filtrado.
 - S71 não substitui revisão de guidelines atuais de hidratação/hiponatremia; D6 deverá fazê-la. Não inferir dose, eficácia de suplemento ou diagnóstico dos modelos. Pendências S21/S22/S24 de F3 permanecem.
+
+
+## Lote F2.8–F2.10 | Consulta em 2026-12-10
+
+Perguntas: como adiposo/fígado regulam fluxos e reserva; como redes neurais e sono influenciam ingestão; como balanço de calor e sistemas de órgãos interagem. Fundamentos e exemplos autorais, sem recomendações individuais. Reabertas S13 (Endotext adiposo), S14 (autonômico), S15 (calor) e S45 (Endotext intestino). Acesso descrito por fonte; recuperar texto não implica leitura integral.
+
+| ID | Referência | Acesso, uso e limitações |
+|---|---|---|
+| F23-S73 | Exercise-regulated lipolysis: Its role and mechanism in health and diseases. [PMC12536597](https://pmc.ncbi.nlm.nih.gov/articles/PMC12536597/) | Texto recuperado; revisão mecanística, ATGL/HSL/MGL, sinalização; inclui modelos animais/celulares, não inferir perda de gordura humana |
+| F23-S74 | Molecular Pathophysiology of Hepatic Glucose Production. [PMC4674831](https://pmc.ncbi.nlm.nih.gov/articles/PMC4674831/) | Texto recuperado; revisão de produção de glicose e regulação, evidência animal/humana; não usar proporções fixas ou assumir depleção universal após jejum |
+| F23-S75 | Ouellet V et al. Brown adipose tissue oxidative metabolism contributes to energy expenditure during acute cold exposure in humans. J Clin Invest. 2012. [DOI 10.1172/JCI60433](https://www.jci.org/articles/view/60433) | Texto editorial recuperado; seis homens, traçadores PET e frio agudo; não quantifica toda termogênese nem perda de peso longitudinal |
+| F23-S76 | Neuroendocrinology and the Genetics of Obesity. [PMC12342173](https://pmc.ncbi.nlm.nih.gov/articles/PMC12342173/) | Texto recuperado; circuitos melanocortínicos, genética humana e modelos animais; não generalizar fenótipos monogênicos ou magnitudes |
+| F23-S77 | OpenStax A&P 2e [12.4 The Action Potential](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential) | Capítulo recuperado; correntes, refratariedade; valores de limiar, amplitude e duração são exemplos, não universais |
+| F23-S78 | OpenStax A&P 2e [12.5 Communication Between Neurons](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons) | Capítulo recuperado; sinapses, somação, receptores; efeito depende de contexto |
+| F23-S79 | OpenStax A&P 2e [15.2 Autonomic Reflexes and Homeostasis](https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis) | Capítulo recuperado; reflexos e controle neural; combinar com S14 |
+| F23-S80 | NIH/NIGMS. [Circadian Rhythms](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) | Página institucional recuperada, revisão de conteúdo 2023; SCN, luz, relógios; não recomendar intervenções clínicas |
+| F23-S81 | Tasali E et al. Effect of Sleep Extension on Objectively Assessed Energy Intake Among Adults With Overweight in Real-life Settings: A Randomized Clinical Trial. JAMA Intern Med. 2022. [Texto editorial](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2788694) | Texto recuperado; 80 adultos, intervenção 2 semanas, ingestão estimada por gasto/estoques; efeito −270 kcal/d (IC95% −393 a −147); não estimar perda de gordura ou resposta individual |
+| F23-S82 | Covassin N et al. Effects of Experimental Sleep Restriction on Energy Intake, Energy Expenditure, and Visceral Obesity. J Am Coll Cardiol. 2022. [PMID 35361348](https://pubmed.ncbi.nlm.nih.gov/35361348/) | Resumo/legendas recuperados; crossover, 12 adultos, 14 dias de oportunidade 4 h vs 9 h, ambiente hospitalar; não extrapolar ao sono habitual de atletas |
+| F23-S83 | Kidney physiology and pathophysiology during heat stress and the modification by exercise, dehydration, heat acclimation and aging. [PMC8098077](https://pmc.ncbi.nlm.nih.gov/articles/PMC8098077/) | Texto recuperado; revisão narrativa de calor, compensabilidade, regulação e rim; estudos humanos/animais, não risco individual nem protocolo |
+| F23-S84 | IOC consensus statement on recommendations and regulations for sport events in the heat. Br J Sports Med. 2023. [PMID 36150754](https://pubmed.ncbi.nlm.nih.gov/36150754/) | Resumo/legendas recuperados; consenso de especialistas e proteção em eventos, não ensaio de intervenção; texto integral bloqueado |
+
+### Acesso e decisões
+- 15 registros novos: 13 com texto de capítulo, página ou artigo recuperado e 2 por resumo/legendas (S82/S84); quatro anteriores reabertos. Não equivale a revisão sistemática ou leitura integral.
+- Bloqueios: PMC5293555 (S74 alternativa acessível), PMC11978587 (S76 alternativa), PMC9317885, PMID 41817569 (BAT 2026), PMC3883579; PMC9394784 e texto editorial DOI 10.1152/physrev.00047.2021, DOI 10.1152/physrev.00038.2020, PMC9811094 e BJSM 57/1/8 (S84 resumo disponível), PMID 37036463, PMC4596225. Não contabilizados como textos consultados. Fragmentos de busca não tratados como leitura integral.
+- S13/S73: lipólise/reesterificação e destino não equivalem a alteração de massa; não inferir efeito de intervenção. S74: não fixar fração de glicogenólise/gliconeogênese. S75: PET não mede toda termogênese nem emagrecimento.
+- S77: limiares neuronais exemplificativos, não constantes. S76: diferenças entre animais e humanos. S81/S82: desenhos e populações não equivalentes; IC e duração preservados, não projetar perda de peso linear.
+- S15: não usar percentual universal de conversão em calor; S83 dá fundamento de compensabilidade e resposta integrada, S84 dá escopo de segurança em eventos. Para recomendações de hidratação, calor, sono ou composição corporal, revisar evidência atual específica em D/A.
+- Pendências S21/S22/S24 para F3 permanecem. Não redistribuir PDFs protegidos.
+
+
+### Complementação de QA antes da publicação
+
+| ID | Referência | Acesso, uso e limitações |
+|---|---|---|
+| F23-S85 | Ketone body metabolism and cardiometabolic implications for cognitive health. [PMC11908690](https://pmc.ncbi.nlm.nih.gov/articles/PMC11908690/) | Texto recuperado; cetogênese e cetólise, ausência de SCOT funcional na via convencional dos hepatócitos; não extrapolar a benefício cognitivo |
+| F23-S86 | Physiology of Sleep. StatPearls. [NBK482512](https://www.ncbi.nlm.nih.gov/sites/books/NBK482512/?report=classic) | Texto recuperado; modelo de dois processos, pressão de sono e relógio circadiano; não adotar afirmações hormonais universais ou recomendações clínicas |
+| F23-S87 | Ashworth et al. Sweat evaporation in humans: A molecular and thermodynamic perspective. Experimental Physiology, 2026. [DOI 10.1113/EP093011](https://physoc.onlinelibrary.wiley.com/doi/10.1113/EP093011) | Texto editorial recuperado; energia de vaporização aproximada 2,4 kJ/g e papel da fração evaporada; não estimar resposta individual |
+
+Rotas PMC8922216, PMC5313038, PMC12949171 e rota inicial NBK482512 bloquearam abertura; alternativas acima efetivamente recuperadas. Corrigida distinção saída bruta/líquida de NEFA em F2.8.
