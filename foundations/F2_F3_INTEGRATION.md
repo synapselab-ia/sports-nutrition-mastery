@@ -13,7 +13,7 @@
 4. F2.8–F2.10 adiposo, neural/apetite e termorregulação; auditoria F2 (entregues).
 5. F3.1–F3.4 ATP e vias metabólicas (entregues; F2-F3-A05).
 6. F3.5–F3.8 substratos, VO₂, limiares e modalidades (entregues; F2-F3-A06).
-7. F3.9–F3.12 fadiga, adaptação, recuperação e integração; auditoria F3.
+7. F3.9–F3.12 fadiga, adaptação, recuperação e integração; produzidas e auditadas em A07. F3 encerrado em QA interno, com ressalvas de acesso documentadas.
 Lotes podem ser divididos quando QA exigir, ou intercalados respeitando dependências. D1/D2 podem ser produzidos quando os fundamentos pertinentes estiverem disponíveis, sem alterar a próxima ação sem registro.
 
 ## Riscos e critérios
