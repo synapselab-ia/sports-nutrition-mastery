@@ -75,3 +75,38 @@ Perguntas: como hormônios coordenam fluxos e se relacionam com adaptações; co
 - S39: usar S45 para incretinas e papel de sinais intestinais; não converter efeitos farmacológicos em efeitos de refeição.
 - Evidência de picos hormonais é específica: S36 associação, S38 comparação experimental; não extrapolar a tratamento, deficiência hormonal, mulheres ou outros grupos sem dados específicos.
 - Nenhum PDF protegido foi redistribuído. Não revisão sistemática própria, nem recomendação de dose. Pendências S21/S22/S24 de F3 permanecem.
+
+
+## Lote F2.5–F2.7 | Consulta de 2026-12-10
+
+Perguntas: como pressão e fluxo se relacionam à entrega de substratos; como ventilação, perfusão e Hb determinam conteúdo/consumo de O₂; como rins e pulmões coordenam água, eletrólitos e pH. Fundamentos humanos e exemplos autorais; não revisão de intervenção nem diretriz de tratamento. S05, S09, S10, S11 e S12 reabertas. Registros abaixo correspondem a capítulos, textos ou resumos efetivamente recuperados; consulta seletiva, não leitura integral.
+
+| ID | Referência | Tipo, acesso, uso e limite |
+|---|---|---|
+| F23-S53 | Betts JG et al. OpenStax A&P 2e (2022), [19.3 Cardiac Cycle](https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle) | Capítulo aberto; sequência do ciclo; sem valores clínicos individuais |
+| F23-S54 | OpenStax A&P [19.4 Cardiac Physiology](https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology) | Capítulo aberto; DC/VS e regulação; não universalizar valores ou FC máxima |
+| F23-S55 | OpenStax A&P [20.3 Capillary Exchange](https://openstax.org/books/anatomy-and-physiology-2e/pages/20-3-capillary-exchange) | Capítulo aberto; trocas e forças; modelo clássico precisa de S56/S57 |
+| F23-S56 | Levick JR, Michel CC. Microvascular fluid exchange and the revised Starling principle. Cardiovasc Res. 2010. [PMID 20200043](https://pubmed.ncbi.nlm.nih.gov/20200043/) | Resumo aberto; revisão, filtração estacionária e exceções; não parametrização humana universal |
+| F23-S57 | Revision of the Starling principle: new views of tissue fluid balance. J Physiol. 2004. [PMC1665155](https://pmc.ncbi.nlm.nih.gov/articles/PMC1665155/) | Texto aberto; perspectiva e evidência experimental animal; glicocálix, πg e linfa; cinética transiente depende do tecido |
+| F23-S58 | Joyner MJ, Casey DP. Muscle blood flow, hypoxia, and hypoperfusion. J Appl Physiol. 2014;116:852–857. [PMID 23887898](https://pubmed.ncbi.nlm.nih.gov/23887898/) | Resumo e legendas abertos; estudos de músculo humano, vasodilatação compensatória; não efeito de suplemento |
+| F23-S59 | OpenStax A&P [22.3 The Process of Breathing](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing) | Capítulo aberto; ventilação/mecânica/controle |
+| F23-S60 | OpenStax A&P [22.5 Transport of Gases](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases) | Capítulo aberto; Hb, CO₂, Bohr/Haldane; não usar percentuais fixos |
+| F23-S61 | Partial Pressure of Oxygen. StatPearls. [NBK493219](https://www.ncbi.nlm.nih.gov/sites/books/NBK493219/) | Texto aberto; CaO₂/DO₂/VO₂, Fick; 1,39 na expressão e 1,34 na descrição; usar convenção declarada, não limiares clínicos |
+| F23-S62 | Omole AE, Launico MV. Physiology, Lung Dead Space. StatPearls, atualização 15 abr 2026. [NBK482501](https://www.ncbi.nlm.nih.gov/sites/books/NBK482501/?report=classic) | Texto aberto; VE e VA; descrição de Bohr usa PaCO₂ (aproximação de Enghoff), não reproduzida |
+| F23-S63 | Dominelli PB, Sheel AW. The pulmonary physiology of exercise. Adv Physiol Educ. 2024;48:238–251. [PMID 38205515](https://pubmed.ncbi.nlm.nih.gov/38205515/), DOI 10.1152/advan.00067.2023 | Resumo aberto; revisão educacional de exercício agudo/saudáveis; texto editorial bloqueado |
+| F23-S64 | OpenStax A&P [25.6 Tubular Reabsorption](https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption) | Capítulo aberto; segmentos e gradiente; simplificações de transporte corrigidas |
+| F23-S65 | OpenStax A&P [25.7 Regulation of Renal Blood Flow](https://openstax.org/books/anatomy-and-physiology-2e/pages/25-7-regulation-of-renal-blood-flow) | Capítulo aberto; autoregulação; não garantir TFG fixa |
+| F23-S66 | OpenStax A&P [25.8 Endocrine Regulation of Kidney Function](https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function) | Capítulo aberto; RAAS, ADH e natriurese; não universalizar efeito sobre TFG nem origem da ECA |
+| F23-S67 | Shahbaz H, Rout P, Gupta M. Creatinine Clearance. StatPearls. [NBK544228](https://www.ncbi.nlm.nih.gov/sites/books/NBK544228/?report=reader) | Texto aberto; clearance, marcador ideal e limitações da creatinina; não adotar fórmulas antigas ou porcentagens fixas |
+| F23-S68 | Physiology, Renal. StatPearls. [NBK538339](https://www.ncbi.nlm.nih.gov/sites/books/NBK538339/) | Texto aberto; filtração, mácula densa e transporte; não usar referências como diagnóstico |
+| F23-S69 | OpenStax A&P [26.3 Electrolyte Balance](https://openstax.org/books/anatomy-and-physiology-2e/pages/26-3-electrolyte-balance) | Capítulo aberto; funções dos íons; evitar doses/valores universais |
+| F23-S70 | Serum Total Carbon Dioxide. Clinical Methods, 3ª ed., 1990. [NBK308](https://www.ncbi.nlm.nih.gov/sites/books/NBK308/) | Texto histórico aberto; relação bicarbonato/CO₂ e coeficientes convencionais; não adotar pontos de corte clínicos antigos |
+| F23-S71 | Hew-Butler T et al. Exercise-Associated Hyponatremia: 2017 Update. Front Med. 2017;4:21. [DOI 10.3389/fmed.2017.00021](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2017.00021/full) | Revisão aberta; mecanismos água/AVP, papel variável de perdas; não diretriz atual de tratamento, nem taxas de ingestão |
+| F23-S72 | State of knowledge on ammonia handling by the kidney. Pflugers Arch. 2024;476:517–531. [PMC11006756](https://pmc.ncbi.nlm.nih.gov/articles/PMC11006756/) | Revisão aberta; amoniagênese, recuperação de HCO₃⁻, geração nova e excreção; inclui modelos experimentais, não aconselhamento dietético |
+
+### Acesso e controle de qualidade
+- 20 novos registros (S53–S72): 17 com texto de capítulo/artigo recuperado e 3 com resumo (S56/S58/S63; S58 também legendas). Cinco registros anteriores reabertos. Identificadores são registros bibliográficos, não contagem de estudos independentes.
+- Aberturas bloqueadas: PMC4551211, PMID 25834232, texto editorial da revisão Joyner/Casey 2015; PMC3972742 (resumo/legendas S58 disponíveis); texto editorial de S63; PMC9482868 e PMC12630018. Não contabilizados como textos lidos. Não utilizados PDFs ou cópias integrais de material protegido; redação autoral e exemplos fictícios.
+- S55: modelo clássico de reabsorção venosa contínua não generalizado, confrontado com S56/S57. S61: coeficientes de capacidade de ligação de Hb explicitados. S62: não confundir Bohr e Enghoff.
+- S05: osmolalidade por massa de solvente; S12: exalar CO₂ tende a elevar pH em demais condições fixas, não reduzir. S64/S66: transporte de ureia e ECA/efeito sobre TFG tratados sem simplificações universais. S72: bicarbonato novo não equivale à recuperação de bicarbonato filtrado.
+- S71 não substitui revisão de guidelines atuais de hidratação/hiponatremia; D6 deverá fazê-la. Não inferir dose, eficácia de suplemento ou diagnóstico dos modelos. Pendências S21/S22/S24 de F3 permanecem.
