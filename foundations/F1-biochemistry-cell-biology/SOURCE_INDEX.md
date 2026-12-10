@@ -73,3 +73,34 @@ Reabertos S08 (OpenStax Enzymes), S09 (Alberts Catalysis, via /sites/books/NBK26
 - S34: publicação recente não significa busca recente; data de corte 2020 e escopo de esforço máximo único preservados.
 - Abertura direta de https://www.nature.com/articles/s42255-020-0251-4 e de https://pmc.ncbi.nlm.nih.gov/articles/PMC5737637/ falhou. Não contabilizadas como fontes lidas. A rota alternativa de S09 foi acessível.
 - Revisão interna da mesma IA; nenhum dado de intervenção individual, dose ou prescrição. Fontes mais atuais e pertinentes serão exigidas para aplicações futuras.
+
+
+## Lote F1.8–F1.10 | Consulta de 2026-12-10
+
+Fontes preexistentes reabertas: S12 (rota alternativa /sites/books/NBK21055/), S13, S14, S15 e S21. A tabela distingue capítulos/textos recuperados de resumos. Não implica leitura integral nem revisão sistemática.
+
+| ID | Referência | Uso e limite |
+|---|---|---|
+| F1-S36 | OpenStax Biology 2e, [4.3 Eukaryotic Cells](https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells) | Capítulo acessado; organelas, organização celular; fundamento didático |
+| F1-S37 | OpenStax Biology 2e, [5.1 Components and Structure](https://openstax.org/books/biology-2e/pages/5-1-components-and-structure) | Capítulo acessado; membranas, fluidez; sem extrapolação nutricional |
+| F1-S38 | OpenStax Biology 2e, [5.2 Passive Transport](https://openstax.org/books/biology-2e/pages/5-2-passive-transport) | Capítulo acessado; difusão/osmose; critérios de tonicidade e atividades explicitados na aula |
+| F1-S39 | A comprehensive overview of substrate specificity of glycoside hydrolases and transporters in the small intestine: ‘A gut feeling’. 2020. [PMC7658089](https://pmc.ncbi.nlm.nih.gov/articles/PMC7658089/) | Revisão com texto acessado; SGLT1 2:1, GLUT5/GLUT2, bomba Na/K; inclui modelos experimentais, não adotar parâmetros como universais |
+| F1-S40 | Richter EA et al. A comprehensive view of muscle glucose uptake: regulation by insulin, contractile activity, and exercise. Physiol Rev. 2025;105(3):1867–1945. [PMID 40173020](https://pubmed.ncbi.nlm.nih.gov/40173020/), DOI 10.1152/physrev.00033.2024 | Resumo acessado; revisão de captação muscular e translocação; parte dos mecanismos deriva de células/animais; texto editorial bloqueado |
+| F1-S41 | Exercise, GLUT4, and skeletal muscle glucose uptake. Physiol Rev. 2013. [PMID 23899560](https://pubmed.ncbi.nlm.nih.gov/23899560/) | Resumo acessado; transporte facilitado, expressão/translocação; não prescreve exercício/dieta |
+| F1-S42 | OpenStax Biology 2e, [15.1 The Genetic Code](https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code) | Capítulo acessado; código e dogma central; não reutilizar classificação imprecisa de aminoácidos da ilustração |
+| F1-S43 | OpenStax Biology 2e, [15.3 Eukaryotic Transcription](https://openstax.org/books/biology-2e/pages/15-3-eukaryotic-transcription) | Capítulo acessado; transcrição nuclear e fatores |
+| F1-S44 | OpenStax Biology 2e, [15.4 RNA Processing in Eukaryotes](https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes) | Capítulo acessado; processamento; exceções às modificações típicas ressalvadas |
+| F1-S45 | Alberts B et al. Molecular Biology of the Cell, 4th ed. 2002. [From RNA to Protein](https://www.ncbi.nlm.nih.gov/sites/books/NBK26829/) | Texto recuperado; ativação de aminoácido, tRNA, elongação e catálise; histórico, fundamento estável |
+| F1-S46 | Assessing the Role of Muscle Protein Breakdown in Response to Nutrition and Exercise in Humans. Sports Med. 2018. [DOI 10.1007/s40279-017-0845-5](https://link.springer.com/article/10.1007/s40279-017-0845-5) | Revisão com texto acessado; proteólise e limitações de medida em humanos |
+| F1-S47 | Tracing metabolic flux to assess optimal dietary protein and amino acid consumption. Exp Mol Med. 2022. [DOI 10.1038/s12276-022-00817-w](https://www.nature.com/articles/s12276-022-00817-w) | Texto recuperado; FSR, precursor e FBR; não usar FSR isolada como requisito nutricional |
+| F1-S48 | OpenStax Biology 2e, [9.2 Propagation of the Signal](https://openstax.org/books/biology-2e/pages/9-2-propagation-of-the-signal) | Capítulo acessado; cascatas e mensageiros |
+| F1-S49 | OpenStax Biology 2e, [9.3 Response to the Signal](https://openstax.org/books/biology-2e/pages/9-3-response-to-the-signal) | Capítulo acessado; respostas celulares |
+| F1-S50 | Signaling and Metabolism. [PMC7849339](https://pmc.ncbi.nlm.nih.gov/articles/PMC7849339/) | Texto recuperado; revisão mecanística de sinalização e mTOR; modelos diversos, não efeito esportivo |
+| F1-S51 | Glucagon Physiology. Endotext. [NCBI Bookshelf NBK279127](https://www.ncbi.nlm.nih.gov/sites/books/NBK279127/) | Capítulo acessado; regulação hepática e limites intertecidual; legenda da figura 5 contradiz texto sobre gliconeogênese/glicogenogênese |
+
+### Limitações e correções
+- §15.5 de OpenStax foi aberto como fonte comparativa (https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis); simplificação de liberação de água no ribossomo não adotada, preferindo mecanismo de transferência acílica S45.
+- S39 substitui uma referência duplicada identificada antes da publicação; revisão específica acessada para transporte intestinal. IDs S01–S51 são registros, não 51 fontes verificadas integralmente. S19 também reaberta.
+- A rota inicial de S12 foi bloqueada e a alternativa funcionou. Texto editorial S40, revisão mTOR de Saxton/Sabatini (PMC5394987/DOI 10.1016/j.cell.2017.02.004), PMC5945561 e PMC8260367 bloquearam acesso; não contabilizados como textos lidos. S50/S21 e resumos acessíveis foram usados conforme limites.
+- S51: seguir descrição textual de glicogenólise e gliconeogênese hepáticas, não erro na legenda. F1.10 evita ação direta universal de glucagon no adipócito humano.
+- Fontes anteriores não foram todas reabertas nesta rodada. Para eficácia, recomendações e segurança, revisão específica será necessária nos domínios futuros.
